@@ -1,0 +1,4 @@
+# Pinned to versions tested on Python 3.9. Minimum versions known to work.
+numpy>=1.24,<3
+scipy>=1.10
+matplotlib>=3.7
